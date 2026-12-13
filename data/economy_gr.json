@@ -1,0 +1,35 @@
+{
+  "observations": {
+    "monthly_salary_floor_eur": 920,
+    "salary_effective": "2026-04-01",
+    "salary_source": "https://ypergasias.gov.gr/en/labour-relations/collective-employment-relations/minimum-wage/",
+    "restaurant_food_vat": 0.13,
+    "crop_source_2025": "https://doi.org/10.2908/APRO_CPSH1",
+    "maize_kg_ha": 9150,
+    "potato_kg_ha": 25000,
+    "carcass_eur_kg": 5.8143,
+    "carcass_source_2026_week_49": "https://agridata.ec.europa.eu/extensions/DataPortal/beef.html",
+    "vat_source": "https://aade.gr/en/services-information/useful-guides/commencement-business-activity/basic-vat-rates"
+  },
+  "scenario_estimates": {
+    "opening_cash_eur": 35000,
+    "employer_multiplier": 1.218,
+    "salary_payments_per_year": 14,
+    "salary_premium": 1.25,
+    "utilities_insurance_maintenance_daily_eur": 115,
+    "blended_delivery_and_payment_rate": 0.125,
+    "rent_monthly_eur": [2050, 2600, 3200],
+    "footfall_scale": [1.0, 1.10, 1.21],
+    "branch_cost_eur": [0, 47000, 59000],
+    "carcass_to_meat": 0.70,
+    "processing_and_delivery_eur_kg": 1.49,
+    "potato_wholesale_eur_kg": 0.79,
+    "maize_eur_kg": 0.28,
+    "patty_kg": 0.135,
+    "potatoes_per_meal_kg": 0.21,
+    "bun_toppings_packaging_eur": 1.14,
+    "plot_hectares": 0.12,
+    "live_to_saleable_beef": 0.39,
+    "annual_loan_rate": 0.074
+  }
+}

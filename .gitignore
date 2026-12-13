@@ -1,0 +1,12 @@
+.godot/
+/dist/
+/build/
+*.exe
+*.pck
+*.log
+*.tmp
+*.save
+*.zip
+*.tpz
+__pycache__/
+.env*
